@@ -1,0 +1,10 @@
+# Secrets - NEVER upload these files to GitHub
+.streamlit/secrets.toml
+secrets.toml
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
